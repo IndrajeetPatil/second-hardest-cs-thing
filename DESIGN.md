@@ -4,7 +4,7 @@ name: Dealing with the Second Hardest Thing in Computer Science
 description: >-
   Clean, high-readability presentation design built on RevealJS simple:
   crisp white canvas, high-contrast dark typography, semantic pastels for
-  good/bad naming contrasts, line-highlighted code blocks, and SVG icons.
+  good/bad naming contrasts, and line-highlighted code blocks.
 colors:
   primary: "#1a1a1a"
   canvas: "#ffffff"
@@ -50,7 +50,7 @@ The visual design specification of the Dealing with the Second Hardest Thing in 
 
 ## Overview
 
-The visual design follows a clean, editorial layout built on Quarto's RevealJS `simple` theme. It prioritises high legibility and clear contrast to present naming conventions and code examples: a crisp white canvas, dark neutral text, semantic pastel containers for good vs. bad naming contrasts, highlighted code lines, and crisp SVG icons.
+The visual design follows a clean, editorial layout built on Quarto's RevealJS `simple` theme. It prioritises high legibility and clear contrast to present naming conventions and code examples: a crisp white canvas, dark neutral text, semantic pastel containers for good vs. bad naming contrasts, and highlighted code lines.
 
 The theme format is Quarto RevealJS (`theme: simple`). Custom styles are defined in `style.css` and mirrored in the front matter above.
 
@@ -79,7 +79,6 @@ The theme format is Quarto RevealJS (`theme: simple`). Custom styles are defined
 
 - **Assistive Headings:** `.sr-only-heading > h2` hides headings visually on dense slides while retaining accessibility semantics.
 - **Line Highlights:** `div.sourceCode pre code.has-line-highlights` preserves unhighlighted lines at full opacity while highlighting selected spans in warm amber (`#fff8e1`).
-- **Icons:** SVG mask icons (`.deck-icon`, `.deck-icon-brands-github`, `.deck-icon-brands-linkedin`, `.deck-icon-solid-envelope`) rendered via CSS masks in `currentColor`.
 - **Mermaid Diagrams:** Dark edge labels (`#1a1a1a`) ensuring contrast against grey backings.
 - **Text Boxes and Callouts:** Use semantic pastel fills without coloured borders or side rules.
 
