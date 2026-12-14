@@ -106,7 +106,7 @@ same pull request.
 
 ## CI/CD
 
-- `.github/workflows/build-presentation.yaml` calls a reusable workflow from
+- `.github/workflows/build-presentation-python.yaml` calls a reusable workflow from
   `IndrajeetPatil/workflows`. Do not inline or modify that workflow here.
 - Pin every `IndrajeetPatil/workflows` reusable workflow call to the full commit
   SHA of a tagged release (`# vX.Y.Z`), with no `@main` or other unpinned

@@ -1,6 +1,6 @@
 # Dealing with the Second Hardest Thing in Computer Science
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/second-hardest-cs-thing/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/second-hardest-cs-thing/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/second-hardest-cs-thing/actions/workflows/build-presentation-python.yaml/badge.svg)](https://github.com/IndrajeetPatil/second-hardest-cs-thing/actions/workflows/build-presentation-python.yaml)
 
 This presentation summarises my understanding of best practices in naming things for software development.
 
