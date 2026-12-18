@@ -27,8 +27,7 @@ alias sync := install
 # Update all dependencies
 update:
     @echo "Updating Python dependencies..."
-    uv lock --upgrade
-    uv sync --no-install-project
+    uv sync --upgrade --no-install-project
     @echo "All dependencies updated!"
 
 # Render slides
