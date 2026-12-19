@@ -9,14 +9,17 @@ authors = [
   { name = "Indrajeet Patil", email = "patilindrajeet.science@gmail.com" },
 ]
 keywords = [
-  "naming",
-  "software-engineering",
   "computer-science",
-  "software-development",
   "llms-txt",
+  "naming",
+  "software-development",
+  "software-engineering",
 ]
-dependencies = ["ipykernel>=7.4.0", "nbclient>=0.11.0", "pyyaml>=6.0.4"]
+dependencies = [
+  "ipykernel>=7.4.0",
+  "nbclient>=0.11.0",
+  "pyyaml>=6.0.4",
+]
 
 [tool.uv]
 required-version = ">=0.13.13"
-
